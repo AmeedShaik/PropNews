@@ -1,6 +1,6 @@
 {
  "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
- "fetched_at": "2026-12-01T15:47:05.646775+00:00",
+ "fetched_at": "2026-12-02T11:08:44.208874+00:00",
  "count": 107,
  "events": [
   {
@@ -592,7 +592,7 @@
    "country": "USD",
    "date": "2026-12-02T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "0.3M",
+   "forecast": "1.0M",
    "previous": "1.1M"
   },
   {
@@ -720,7 +720,7 @@
    "country": "USD",
    "date": "2026-12-03T08:30:00-05:00",
    "impact": "Low",
-   "forecast": "190K",
+   "forecast": "192K",
    "previous": "189K"
   },
   {
@@ -728,7 +728,7 @@
    "country": "USD",
    "date": "2026-12-03T09:45:00-05:00",
    "impact": "Low",
-   "forecast": "54.8",
+   "forecast": "54.7",
    "previous": "54.7"
   },
   {
@@ -752,7 +752,7 @@
    "country": "USD",
    "date": "2026-12-03T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-21B",
    "previous": "-24B"
   },
   {
@@ -816,7 +816,7 @@
    "country": "USD",
    "date": "2026-12-04T08:30:00-05:00",
    "impact": "High",
-   "forecast": "94K",
+   "forecast": "92K",
    "previous": "165K"
   },
   {
