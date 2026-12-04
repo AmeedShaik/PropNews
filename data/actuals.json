@@ -1,6 +1,6 @@
 {
  "source": "BLS + EIA public APIs",
- "fetched_at": "2026-12-04T08:59:11.763298+00:00",
+ "fetched_at": "2026-12-04T17:51:52.839669+00:00",
  "items": [
   {
    "titles": [
@@ -25,27 +25,27 @@
     "Non-Farm Employment Change"
    ],
    "kind": "monthly",
-   "period": "2026-10",
-   "actual": "165K",
-   "first_seen": "2026-11-10T17:17:48.100655+00:00"
+   "period": "2026-11",
+   "actual": "-6K",
+   "first_seen": "2026-12-04T17:51:52.839669+00:00"
   },
   {
    "titles": [
     "Unemployment Rate"
    ],
    "kind": "monthly",
-   "period": "2026-10",
-   "actual": "4.1%",
-   "first_seen": "2026-11-10T17:17:48.100655+00:00"
+   "period": "2026-11",
+   "actual": "4.0%",
+   "first_seen": "2026-12-04T17:51:52.839669+00:00"
   },
   {
    "titles": [
     "Average Hourly Earnings m/m"
    ],
    "kind": "monthly",
-   "period": "2026-10",
-   "actual": "0.4%",
-   "first_seen": "2026-11-10T17:17:48.100655+00:00"
+   "period": "2026-11",
+   "actual": "0.2%",
+   "first_seen": "2026-12-04T17:51:52.839669+00:00"
   },
   {
    "titles": [
@@ -89,7 +89,10 @@
   "Core PPI m/m|2026-10": "2026-11-13T14:51:04.703372+00:00",
   "Crude Oil Inventories|2026-11-13": "2026-11-18T20:49:54.791824+00:00",
   "Crude Oil Inventories|2026-11-20": "2026-11-25T20:05:46.591962+00:00",
-  "Crude Oil Inventories|2026-11-27": "2026-12-03T15:15:31.479708+00:00"
+  "Crude Oil Inventories|2026-11-27": "2026-12-03T15:15:31.479708+00:00",
+  "Non-Farm Employment Change|2026-11": "2026-12-04T17:51:52.839669+00:00",
+  "Unemployment Rate|2026-11": "2026-12-04T17:51:52.839669+00:00",
+  "Average Hourly Earnings m/m|2026-11": "2026-12-04T17:51:52.839669+00:00"
  },
  "errors": []
 }
