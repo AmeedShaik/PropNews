@@ -1,7 +1,7 @@
 {
  "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
- "fetched_at": "2026-12-08T04:55:45.860047+00:00",
- "count": 104,
+ "fetched_at": "2026-12-08T16:29:59.173588+00:00",
+ "count": 105,
  "events": [
   {
    "title": "ANZ Job Advertisements m/m",
@@ -278,7 +278,7 @@
   {
    "title": "10-y Bond Auction",
    "country": "GBP",
-   "date": "2026-12-08T05:33:00-05:00",
+   "date": "2026-12-08T05:02:00-05:00",
    "impact": "Low",
    "forecast": "",
    "previous": "5.27|3.4"
@@ -294,18 +294,18 @@
   {
    "title": "ADP Weekly Employment Change",
    "country": "USD",
-   "date": "2026-12-08T08:15:00-05:00",
+   "date": "2026-12-08T08:14:00-05:00",
    "impact": "Low",
    "forecast": "",
-   "previous": ""
+   "previous": "21.0K"
   },
   {
    "title": "ADP Weekly Employment Change",
    "country": "USD",
-   "date": "2026-12-08T08:16:00-05:00",
+   "date": "2026-12-08T08:15:00-05:00",
    "impact": "Low",
    "forecast": "",
-   "previous": "21.0K"
+   "previous": "16.5K"
   },
   {
    "title": "Trade Balance",
@@ -338,6 +338,14 @@
    "impact": "Low",
    "forecast": "-119.3B",
    "previous": "-105.0B"
+  },
+  {
+   "title": "Treasury Sec Bessent Speaks",
+   "country": "USD",
+   "date": "2026-12-08T09:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": ""
   },
   {
    "title": "10-y Bond Auction",
