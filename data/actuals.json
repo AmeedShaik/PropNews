@@ -1,6 +1,6 @@
 {
  "source": "BLS + EIA public APIs",
- "fetched_at": "2026-12-09T14:39:12.195690+00:00",
+ "fetched_at": "2026-12-10T03:30:12.440769+00:00",
  "items": [
   {
    "titles": [
@@ -70,9 +70,9 @@
     "Crude Oil Inventories"
    ],
    "kind": "weekly",
-   "period": "2026-11-27",
-   "actual": "3.3M",
-   "first_seen": "2026-12-03T15:15:31.479708+00:00"
+   "period": "2026-12-04",
+   "actual": "2.4M",
+   "first_seen": "2026-12-10T03:30:12.440769+00:00"
   }
  ],
  "first_seen": {
@@ -92,7 +92,8 @@
   "Crude Oil Inventories|2026-11-27": "2026-12-03T15:15:31.479708+00:00",
   "Non-Farm Employment Change|2026-11": "2026-12-04T17:51:52.839669+00:00",
   "Unemployment Rate|2026-11": "2026-12-04T17:51:52.839669+00:00",
-  "Average Hourly Earnings m/m|2026-11": "2026-12-04T17:51:52.839669+00:00"
+  "Average Hourly Earnings m/m|2026-11": "2026-12-04T17:51:52.839669+00:00",
+  "Crude Oil Inventories|2026-12-04": "2026-12-10T03:30:12.440769+00:00"
  },
  "errors": []
 }
