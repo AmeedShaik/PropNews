@@ -1,6 +1,6 @@
 {
  "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
- "fetched_at": "2026-12-10T21:17:47.535127+00:00",
+ "fetched_at": "2026-12-11T06:04:48.708437+00:00",
  "count": 105,
  "events": [
   {
@@ -676,20 +676,20 @@
    "previous": "-404.1B"
   },
   {
+   "title": "Mid-Year Economic and Fiscal Outlook",
+   "country": "AUD",
+   "date": "2026-12-10T16:30:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": ""
+  },
+  {
    "title": "BusinessNZ Manufacturing Index",
    "country": "NZD",
    "date": "2026-12-10T16:30:00-05:00",
    "impact": "Low",
    "forecast": "",
    "previous": "54.9"
-  },
-  {
-   "title": "Mid-Year Economic and Fiscal Outlook",
-   "country": "AUD",
-   "date": "2026-12-10T19:03:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": ""
   },
   {
    "title": "GDP m/m",
