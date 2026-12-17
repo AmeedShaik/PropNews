@@ -1,6 +1,6 @@
 {
  "source": "BLS + EIA public APIs",
- "fetched_at": "2026-12-16T23:13:35.924849+00:00",
+ "fetched_at": "2026-12-17T03:28:25.825084+00:00",
  "items": [
   {
    "titles": [
@@ -88,9 +88,9 @@
     "Crude Oil Inventories"
    ],
    "kind": "weekly",
-   "period": "2026-12-04",
-   "actual": "2.4M",
-   "first_seen": "2026-12-10T03:30:12.440769+00:00"
+   "period": "2026-12-11",
+   "actual": "-2.1M",
+   "first_seen": "2026-12-16T21:20:31.696163+00:00"
   }
  ],
  "first_seen": {
