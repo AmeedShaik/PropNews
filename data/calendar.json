@@ -1,6 +1,6 @@
 {
  "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
- "fetched_at": "2026-12-18T00:24:39.685037+00:00",
+ "fetched_at": "2026-12-18T05:49:15.702894+00:00",
  "count": 131,
  "events": [
   {
@@ -926,7 +926,7 @@
   {
    "title": "BOJ Policy Rate",
    "country": "JPY",
-   "date": "2026-12-17T22:30:00-05:00",
+   "date": "2026-12-17T21:53:00-05:00",
    "impact": "High",
    "forecast": "<1.50%",
    "previous": "<1.25%"
@@ -934,7 +934,7 @@
   {
    "title": "Monetary Policy Statement",
    "country": "JPY",
-   "date": "2026-12-17T22:30:00-05:00",
+   "date": "2026-12-17T21:53:00-05:00",
    "impact": "High",
    "forecast": "",
    "previous": ""
