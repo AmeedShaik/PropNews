@@ -1,6 +1,6 @@
 {
  "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
- "fetched_at": "2026-12-23T01:39:25.277388+00:00",
+ "fetched_at": "2026-12-23T08:38:23.480841+00:00",
  "count": 51,
  "events": [
   {
@@ -172,14 +172,6 @@
    "previous": "1.8%"
   },
   {
-   "title": "Foreign Direct Investment ytd/y",
-   "country": "CNY",
-   "date": "2026-12-23T02:02:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-2.4%"
-  },
-  {
    "title": "UBS Economic Expectations",
    "country": "CHF",
    "date": "2026-12-23T04:00:00-05:00",
@@ -298,6 +290,14 @@
    "impact": "High",
    "forecast": "",
    "previous": ""
+  },
+  {
+   "title": "Foreign Direct Investment ytd/y",
+   "country": "CNY",
+   "date": "2026-12-24T02:02:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-2.4%"
   },
   {
    "title": "German Bank Holiday",
