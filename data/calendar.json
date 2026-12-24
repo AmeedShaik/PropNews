@@ -1,6 +1,6 @@
 {
  "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
- "fetched_at": "2026-12-24T01:45:24.181780+00:00",
+ "fetched_at": "2026-12-24T08:39:23.260552+00:00",
  "count": 51,
  "events": [
   {
@@ -294,18 +294,10 @@
   {
    "title": "BOJ Gov Ueda Speaks",
    "country": "JPY",
-   "date": "2026-12-23T20:05:00-05:00",
+   "date": "2026-12-23T22:44:00-05:00",
    "impact": "High",
    "forecast": "",
    "previous": ""
-  },
-  {
-   "title": "Foreign Direct Investment ytd/y",
-   "country": "CNY",
-   "date": "2026-12-24T02:02:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-2.4%"
   },
   {
    "title": "German Bank Holiday",
@@ -370,6 +362,14 @@
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
+  },
+  {
+   "title": "Foreign Direct Investment ytd/y",
+   "country": "CNY",
+   "date": "2026-12-25T02:02:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-2.4%"
   },
   {
    "title": "German Bank Holiday",
