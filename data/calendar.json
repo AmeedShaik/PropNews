@@ -1,6 +1,6 @@
 {
  "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
- "fetched_at": "2026-12-25T08:51:51.876794+00:00",
+ "fetched_at": "2026-12-25T16:26:05.940168+00:00",
  "count": 51,
  "events": [
   {
@@ -364,14 +364,6 @@
    "previous": ""
   },
   {
-   "title": "Foreign Direct Investment ytd/y",
-   "country": "CNY",
-   "date": "2026-12-25T02:02:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-2.4%"
-  },
-  {
    "title": "German Bank Holiday",
    "country": "EUR",
    "date": "2026-12-25T02:02:00-05:00",
@@ -394,6 +386,14 @@
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
+  },
+  {
+   "title": "Foreign Direct Investment ytd/y",
+   "country": "CNY",
+   "date": "2026-12-25T04:00:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-2.4%"
   },
   {
    "title": "Bank Holiday",
