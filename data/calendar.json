@@ -1,7 +1,7 @@
 {
  "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
- "fetched_at": "2026-12-28T07:55:57.697062+00:00",
- "count": 37,
+ "fetched_at": "2026-12-28T18:52:00.223979+00:00",
+ "count": 38,
  "events": [
   {
    "title": "Bank Holiday",
@@ -74,6 +74,14 @@
    "impact": "Low",
    "forecast": "0.5%",
    "previous": "0.9%"
+  },
+  {
+   "title": "President Trump Speaks",
+   "country": "USD",
+   "date": "2026-12-28T09:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": ""
   },
   {
    "title": "HPI m/m",
